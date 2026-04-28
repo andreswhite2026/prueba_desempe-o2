@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: sticky;
+    top: 0%;
+}
+
+.monkeys{
+    font-family: cursive;
+    color: wheat;
+    margin-top: -12px
+}
+
+h1 span{
+    display: block;
+    line-height: 1;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HAMBURGER MENU */
+.menu-toggle {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url(https://i0.wp.com/knobstudio.com.mx/wp-content/uploads/2018/04/artic-monkeys.jpg) center/cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #c49b63;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #a67c52;
+}
+
+/* SCHEDULE TABLE */
+.schedule {
+    padding: 40px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #c49b63;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 40px;
+}
+
+.about ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+/* GALLERY GRID */
+.multimedia {
+    padding: 40px;
+}
+
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.grid-gallery img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+    }
+
+    nav.active {
+        display: block;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .hero {
+        height: 250px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .grid-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule,
+    .about,
+    .multimedia {
+        padding: 20px;
+    }
+}
